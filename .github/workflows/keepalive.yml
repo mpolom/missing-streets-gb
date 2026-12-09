@@ -2,7 +2,7 @@ name: keepalive
 
 on:
   schedule:
-    - cron: "5 5 5 * *" # monthly on the 5th
+    - cron: '5 5 5 * *' # monthly on the 5th
   workflow_dispatch:
 
 permissions:

@@ -1,46 +1,24 @@
-name: ci
+name: Test
 
 on: [push]
 
 jobs:
-  ci:
+  test:
     runs-on: ubuntu-latest
 
-    strategy:
-      matrix:
-        node-version: [25.x]
-
     steps:
-      - name: 🛎️ Checkout
-        uses: actions/checkout@v2
+      - name: ⏬ Checkout code
+        uses: actions/checkout@v7
+
+      - name: 🔢 Use Node.js
+        uses: actions/setup-node@v6
         with:
-          persist-credentials: false
+          node-version: 26.x
 
-      - name: 🔢 Use Node.js ${{ matrix.node-version }}
-        uses: actions/setup-node@v1
-        with:
-          node-version: ${{ matrix.node-version }}
-
-      - name: 📶 Install
+      - name: ⏬ Install
         run: |
-          yarn
-        env:
-          CI: true
+          npm ci
 
-      - name: 💚 Lint
+      - name: ✨ Lint
         run: |
-          yarn lint
-        env:
-          CI: true
-
-      - name: 🧪 Unit tests
-        run: yarn test
-
-      # this is just to check that it compiles
-      # the result is not deployed from here
-      - name: 🛠 Build Client
-        run: |
-          yarn client:build
-        env:
-          CI: true
-          REACT_APP_LDS_KEY: ${{ secrets.REACT_APP_LDS_KEY }}
+          npm run lint

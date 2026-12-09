@@ -3,13 +3,13 @@
     "esModuleInterop": true,
     "resolveJsonModule": true,
     "strict": true,
-    "module": "esnext",
-    "moduleResolution": "node",
-    "lib": ["dom", "dom.iterable", "esnext"],
-    "target": "es2019",
-    "noEmit": true,
+    "module": "node16",
+    "moduleResolution": "node16",
     "skipLibCheck": true,
-    "jsx": "react-jsx"
+    "types": ["node"],
+    "lib": ["esnext"],
+    "target": "es2021",
+    "noEmit": true
   },
-  "include": ["src", "script"]
+  "include": ["src"]
 }
