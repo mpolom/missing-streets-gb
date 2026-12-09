@@ -2,7 +2,7 @@ name: Sync
 
 on:
   schedule:
-    - cron: "6 18 * * 3"
+    - cron: "6 18 * * 4"
   workflow_dispatch:
 
 permissions:

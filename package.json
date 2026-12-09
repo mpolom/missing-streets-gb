@@ -11,7 +11,7 @@
     "lint": "eslint . && tsc"
   },
   "dependencies": {
-    "@osm-conflation-engine/cli": "3.16.0-beta",
+    "@osm-conflation-engine/cli": "^3.16.0",
     "adm-zip": "^0.6.1",
     "shpjs": "^6.2.0"
   },

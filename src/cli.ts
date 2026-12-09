@@ -22,7 +22,8 @@ const config: Config = {
     wiki_page: 'https://osdatahub.os.uk/data/downloads/open/OpenRoads',
     license_waiver_url:
       'https://osm.wiki/Contributors#Ordnance_Survey_OpenData',
-    // image: 'https://upload.wikimedia.org/wikipedia/commons/1/1a/Batham_Gate_-_geograph.org.uk_-_214884.jpg',
+    image_url:
+      'https://upload.wikimedia.org/wikipedia/commons/1/1a/Batham_Gate_-_geograph.org.uk_-_214884.jpg',
   },
   source_data: {
     type: 'file',
